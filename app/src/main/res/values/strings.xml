@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">FitTrack</string>
+    <string name="app_tagline">Nutrition &amp; Fitness Companion</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_nutrition">Nutrition</string>
+    <string name="nav_workout">Workout</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_daily_overview">Daily Overview</string>
+    <string name="home_nutrition_summary">Nutrition Summary</string>
+    <string name="home_water_intake">Water Intake</string>
+    <string name="home_workout_progress">Workout Progress</string>
+    <string name="home_view_progress">Progress &amp; Milestones</string>
+    <string name="home_view_progress_subtitle">Weekly charts, consistency &amp; achievements</string>
+    <string name="home_calories_left">kcal left</string>
+    <string name="home_calories_over">kcal over</string>
+
+    <!-- Nutrition -->
+    <string name="nutrition_title">Nutrition</string>
+    <string name="nutrition_search_hint">Search foods (e.g. chicken, oats, eggs)...</string>
+    <string name="nutrition_add_food">Log Food</string>
+    <string name="nutrition_create_custom">Custom Food</string>
+    <string name="nutrition_daily_log">Today\'s Food Log</string>
+    <string name="nutrition_empty_log">No meals logged for this day yet. Tap + to add your first meal.</string>
+
+    <!-- Workout -->
+    <string name="workout_title">Workout</string>
+    <string name="workout_history">Weekly History</string>
+    <string name="workout_log_set">Log Workout</string>
+    <string name="workout_empty_history">No workouts recorded this week yet. Select an exercise to log sets.</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Progress</string>
+    <string name="progress_weekly_activity">Weekly Activity</string>
+    <string name="progress_consistency">Consistency</string>
+    <string name="progress_milestones">Personal Milestones</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_save">Save Changes</string>
+    <string name="profile_interests">Fitness Interests</string>
+    <string name="profile_preferences">Activity Preferences</string>
+    <string name="profile_goals">Daily Targets</string>
+</resources>

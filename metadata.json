@@ -1,0 +1,6 @@
+{
+  "name": "FitTrack",
+  "description": "Nutrition & fitness companion with local tracking for meals, water intake, workouts, progress charts, and personal milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
